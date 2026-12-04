@@ -177,30 +177,46 @@
 
 # Project
 
+Simple Calculator
 Create a calculator that can perform basic arithmetic operations like addition, subtraction, multiplication and division.
 
+Number Guessing Game
 Create a game where the computer randomly selects a number and the user has to guess it. The program gives hints whether the quess is too high or too low.
 
+
+To-Do List Application
 Create a simple to-do list application where the user can add, view and delete tasks. This project helps in understanding lists, loops, functions and file handling (to save tasks).
 
+
+Quiz Application
 Create a quiz application that asks multiple choice questions to the user, checks the answers and shows the final score.
 
+
+Student Marks Calculator
 Create a student marks calculator that takes marks of different subjects, calculates total marks, percentage and grade. This project helps you understand user input, lists, loops and conditional statements.
 
+
+Password Generator
 Create a password generator that can generate strong and random passwords of a given length. This project heips in understanding
 the use of random module, string handling and user input.
 
+
+Expense Tracker
 Create a simple expense tracker that allows the user to add expenses, view all expenses, calculate total expenses and optionally save the expenses to a file.
 
+Contact Book (Phone Book)
 Create a simple contact book to add, view, search and delete contacts. This project heips in understanding dictionaries, functions and menu driven programs.
 
+
+Library Management System
 Create a simple library management system that allows the user to add books, view available books, Issue beoks, return books and search books using Python. This project helps in understanding dictionaries, lists, functions, user input and File handling.
 
-
+Weather Information App
 Create a simple weather information app that allows the user to enter a city name and get current weather details like temperature, humidity and weather condition using a public API (OpenWeatherMap). This project helps in understanding API  requests, 35ON data and error handling.
 
 
+QR Code Generator 
 Create a simple QR code generator that allows the user to enter text / URL and generate a QR code image. This project is useful in real life for sharing links (website, YouTube, portfolio), Wi-Fi details, contact information, or any text In a QR code format.
 
-
+To-Do List App
 Create a fully functional To-Do List upplication using Python. The user can add, view, mark tasks as complete, delete tasks and save data in a file so that tasks remain even after closing the program. This project is simple, useful in real life and also good for your GitHub portfolio.

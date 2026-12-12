@@ -3,7 +3,8 @@ student = {
     "age": 24,
     "course": "MCA",
     "city": "Bokaro",
-    "marks": [85, 90, 78, 95, 88]
+    "marks": [85, 90, 78, 95, 88],
+    "subject":"python"
 }
 x = student["name"]
 print(x)
@@ -24,4 +25,7 @@ for i in student:
 
     elif i == "marks":
         print("Marks:", student[i])
+
+    elif i == "subject":
+        print("subject",student[i])
         
